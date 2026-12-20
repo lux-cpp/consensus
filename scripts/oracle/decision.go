@@ -95,8 +95,8 @@ func decisions() []map[string]any {
 			// count and this is what the chain carries, so a row states both
 			// denominators in both units — and a runner can check that the roll
 			// reading would have refused the row, in seats as well as in stake.
-			"roll":         len(c.Set),
-			"voted":        c.Voted,
+			"roll":  len(c.Set),
+			"voted": c.Voted,
 			// What the certificate DECLARES its quorum to be. It is projected because
 			// the declaration is now load-bearing: a certificate must declare exactly
 			// the floor its set derives, and three rows declare something else on
